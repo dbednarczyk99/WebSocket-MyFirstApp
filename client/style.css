@@ -72,6 +72,18 @@ p {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
+
+  p {
+    margin: 0;
+    color: #fff;
+  }
+}
+
+.bot {
+  p {
+    font-style: italic;
+    color: #aaaaaa;
+  }
 }
 
 .message--self {
